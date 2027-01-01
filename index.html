@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Khandadhar | Explore Odisha</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">ODISHA<span>TOUR</span></a>
+
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+    </div>
+
+    <a href="#gallery" class="nav-btn">Explore Now</a>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="tag">DISCOVER THE BEAUTY OF ODISHA</span>
+
+      <h1>Khandadhar<br><span>Waterfall</span></h1>
+
+      <p>
+        Experience the magic of nature, beautiful forests
+        and the breathtaking waterfall of Sundargarh.
+      </p>
+
+      <a href="#gallery" class="primary-btn">
+        Explore Gallery ↓
+      </a>
+
+      <div class="location">
+        📍 Sundargarh, Odisha, India
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <span>01 / NATURE EXPERIENCE</span>
+      <span>SCROLL TO DISCOVER ↓</span>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about section" id="about">
+
+    <div class="about-image">
+      <img src="assets/khandadhar.jpg"
+           alt="Khandadhar waterfall"
+           onerror="this.style.display='none'">
+      <span class="image-label">THE BEAUTY OF ODISHA</span>
+    </div>
+
+    <div class="about-content">
+      <span class="section-tag">ABOUT THE DESTINATION</span>
+
+      <h2>Nature's Beautiful<br>Masterpiece.</h2>
+
+      <p>
+        Khandadhar Waterfall is a famous natural attraction
+        in Sundargarh district of Odisha. Surrounded by
+        beautiful green forests, it offers a wonderful
+        experience for nature lovers and travellers.
+      </p>
+
+      <div class="details">
+        <div>
+          <strong>Location</strong>
+          <span>Sundargarh, Odisha</span>
+        </div>
+
+        <div>
+          <strong>Experience</strong>
+          <span>Nature & Photography</span>
+        </div>
+      </div>
+
+      <a href="#gallery" class="primary-btn">View Photos →</a>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="gallery section" id="gallery">
+
+    <div class="gallery-heading">
+      <div>
+        <span class="section-tag">CAPTURE THE MOMENTS</span>
+        <h2>Our Photo Gallery</h2>
+        <p>Upload and explore your favourite Khandadhar photos.</p>
+      </div>
+
+      <label for="photoInput" class="upload-btn">
+        ＋ Upload Photos
+      </label>
+
+      <input type="file"
+             id="photoInput"
+             accept="image/*"
+             multiple
+             hidden>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+
+      <div class="photo-card">
+        <img src="assets/khandadhar.jpg"
+             alt="Khandadhar waterfall view"
+             onerror="this.closest('.photo-card').remove()">
+        <div class="photo-info">
+          <h3>Khandadhar Waterfall</h3>
+          <button class="view-btn"
+                  onclick="openImage(this.parentElement.parentElement.querySelector('img').src)">
+            View Photo ↗
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="empty-message" id="emptyMessage">
+      Your uploaded photos will appear here.
+    </p>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h2>ODISHA<span>TOUR</span></h2>
+    <p>Explore Nature. Capture Memories.</p>
+    <p>© 2027 Khandadhar Explore | Frontend Project</p>
+  </footer>
+
+  <!-- IMAGE PREVIEW -->
+  <div class="lightbox" id="lightbox">
+    <button class="close-btn" id="closePreview">×</button>
+    <img id="previewImage" src="" alt="Full photo preview">
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
